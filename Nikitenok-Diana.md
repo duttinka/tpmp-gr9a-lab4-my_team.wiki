@@ -11,7 +11,7 @@
 1.  [[Use-Case-Diagram|1. Use Case Diagram]]
 2.  [[Activity-Diagrams|2. Activity Diagrams]]
     * [[Activity-Diagram-Auth|2.1. User Authentication]]
-    * [[Activity-Diagram-Menu-Operations|2.2. Menu Interaction and Film Operations]]
+    * [[Activity-Diagram-Photo|2.2. Add film with photo]]
 3.  [[Class-Diagram|3. Class Diagram]]
 4.  [[Sequence-Diagrams|4. Sequence Diagrams]]
     * [[Sequence-Diagram-Auth|4.1. User Authentication]]
