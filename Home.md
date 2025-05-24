@@ -17,7 +17,7 @@
 ## Ссылки на основные разделы:
 
 ### 1. Индивидуальное задание Упражнение 1.2 (Никитёнок Диана)
-* **[[Nikitenok-Diana|Specification for "Kinolenta" Project]]**
+* **[[Nikitenok-Diana|Nikitenok-Diana]]**
 
 ### 2. Документация по Командному Проекту
 
