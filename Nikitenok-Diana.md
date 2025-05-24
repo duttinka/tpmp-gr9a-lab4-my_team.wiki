@@ -16,4 +16,4 @@
 4.  [[Sequence-Diagrams|4. Sequence Diagrams]]
     * [[Sequence-Diagram-Auth|4.1. User Authentication]]
     * [[Sequence-Diagram-Add-Film|4.2. Adding a New Film]]
-5.  [[Kinolenta-Component-Diagram|5. Component Diagram]]
+5.  [[Component-Diagram|5. Component Diagram]]
